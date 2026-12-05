@@ -1,0 +1,3 @@
+# O site pede "noindex" em cada resposta; o rastreio fica liberado para que o aviso seja lido.
+User-agent: *
+Allow: /
